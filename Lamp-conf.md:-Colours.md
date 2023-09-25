@@ -85,6 +85,7 @@ Due to how Lamp stores these colours I've made a quick cheat sheet for the alpha
 ```
 ### Discord's Clyde's Ai Generated Scheme
 ```
+Not for the faint of heart....
 <Colour_WindowBackground>51216B-ef</Colour_WindowBackground>
 <Colour_MenuBar>EFD951-ff</Colour_MenuBar>
 <Colour_Text>ffffff-ff</Colour_Text>
