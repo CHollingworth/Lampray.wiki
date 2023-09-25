@@ -1,4 +1,4 @@
-## THE MOD TYPE OPTIONS
+## Mod Type Definitions
 And here's an overview of the different Mod Types you can select in LAMP, and what they mean for deployment. Each Mod Type copies mods to a different part of the game directories, depending on what is required by the mod.
 
 ### Standard Mods
@@ -56,7 +56,7 @@ to:
 
 This if for mods that done require anything to be added to the mod-settings, e.g. ImprovedUI, ModFixer, Better Containers.
 
-A FEW NOTES ON DEPLOYMENT
+## Notes on deployment
 - I always do things step-by-step. For example, if I accidentally deployed a mod under the wrong Mod Type, I first Disable it, then hit Deploy button to ensure it is removed; only then do I change the Mod Type to whatever I should be using, and then hit Deploy again. 
 - When you download a mod, unzip it first and look at the contents, then compare to the descriptions above to figure out what Mod Type to use.
 - Don't forget to SHUT DOWN LAMP before you start to play.
