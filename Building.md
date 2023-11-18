@@ -5,7 +5,6 @@ Building lamp is straight forward and should only require three commands.
 ### Libaries
 - SDL2
 - PkgConfig
-- Pugixml-dev
 - libcurl4-openssl-dev
 
 ### System Requirements
