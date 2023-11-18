@@ -1,5 +1,5 @@
 ## Conf.md Lines
-Lamp has fully customisable colours so that you can match your setup perfectly, within conf.md you'll find these lines;
+Lampray has fully customisable colours so that you can match your setup perfectly, within conf.md you'll find these lines;
 ```<Colour_WindowBackground>0f0f0f-ef</Colour_WindowBackground>
 		<Colour_MenuBar>232323-ff</Colour_MenuBar>
 		<Colour_Text>ffffff-ff</Colour_Text>
@@ -13,7 +13,7 @@ Lamp has fully customisable colours so that you can match your setup perfectly, 
 These dictate the colours of each of those elements with a hexcode followed by a alpha channel after the - symbol.  
 
 ## Hex Transparency
-Due to how Lamp stores these colours I've made a quick cheat sheet for the alpha column;
+Due to how Lampray stores these colours I've made a quick cheat sheet for the alpha column;
 ```    0.0f: -00 # Fully Transparent
     0.1f: -1a
     0.2f: -33
