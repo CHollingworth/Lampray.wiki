@@ -1,5 +1,5 @@
 # Building Lamp
-Building lamp is straight forward and should only require three commands.
+Building lampray is straight forward and should only require three commands.
 
 ## Build Requirements
 ### Libaries
